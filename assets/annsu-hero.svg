@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="ah-title ah-desc">
+  <title id="ah-title">Annsu Choudhary — Structured code. Creative execution.</title>
+  <desc id="ah-desc">A burgundy editorial banner with a fine technical grid, orbital geometry, a glowing underline, and subtle animated gradients.</desc>
+  <defs>
+    <linearGradient id="ah-base" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10070C"/>
+      <stop offset="0.55" stop-color="#190B12"/>
+      <stop offset="1" stop-color="#451126"/>
+    </linearGradient>
+    <linearGradient id="ah-wash" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#701A3D" stop-opacity="0"/>
+      <stop offset="0.52" stop-color="#C77B9B" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#701A3D" stop-opacity="0"/>
+      <animate class="ah-motion" attributeName="x1" values="-1;1;-1" dur="16s" repeatCount="indefinite"/>
+      <animate class="ah-motion" attributeName="x2" values="0;2;0" dur="16s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="ah-ink" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F8F0F3"/>
+      <stop offset="1" stop-color="#E5B5C7"/>
+    </linearGradient>
+    <linearGradient id="ah-streak" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#C77B9B" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#F8F0F3"/>
+      <stop offset="1" stop-color="#C77B9B" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="ah-halo">
+      <stop offset="0" stop-color="#C77B9B" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#701A3D" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="ah-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#E5B5C7" stroke-opacity="0.075" stroke-width="1"/>
+    </pattern>
+    <mask id="ah-wash-mask">
+      <rect width="1200" height="440" fill="url(#ah-wash-mask-gradient)"/>
+    </mask>
+    <linearGradient id="ah-wash-mask-gradient" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.45" stop-color="#fff" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0.15"/>
+    </linearGradient>
+    <filter id="ah-glow" x="-60%" y="-400%" width="220%" height="900%">
+      <feGaussianBlur stdDeviation="5" result="ah-blur"/>
+      <feMerge>
+        <feMergeNode in="ah-blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      @media (prefers-reduced-motion: reduce) {
+        .ah-motion { display: none; }
+      }
+    </style>
+  </defs>
+  <rect width="1200" height="440" fill="url(#ah-base)"/>
+  <rect class="ah-motion" width="1200" height="440" fill="url(#ah-wash)" mask="url(#ah-wash-mask)" opacity="0.72"/>
+  <rect width="1200" height="440" fill="url(#ah-grid)"/>
+  <path d="M0 355H1200M850 0V440" stroke="#E5B5C7" stroke-opacity="0.08"/>
+
+  <circle cx="1018" cy="210" r="190" fill="url(#ah-halo)"/>
+  <g fill="none" stroke="#E5B5C7" stroke-opacity="0.22">
+    <circle cx="1018" cy="210" r="126"/>
+    <ellipse cx="1018" cy="210" rx="172" ry="76" transform="rotate(-32 1018 210)"/>
+    <ellipse cx="1018" cy="210" rx="172" ry="76" transform="rotate(32 1018 210)"/>
+    <circle cx="1018" cy="210" r="3" fill="#E5B5C7" stroke="none"/>
+  </g>
+  <circle class="ah-motion" cx="1018" cy="210" r="5" fill="#F8F0F3" filter="url(#ah-glow)">
+    <animateMotion dur="28s" repeatCount="indefinite" path="M 0,0 a 172,76 -32 1,0 344,0 a 172,76 -32 1,0 -344,0"/>
+  </circle>
+
+  <text x="86" y="92" fill="#C77B9B" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="4">DESIGN / BUILD / DELIGHT</text>
+  <text x="82" y="198" fill="url(#ah-ink)" font-family="Georgia, 'Times New Roman', serif" font-size="76" letter-spacing="-2">Annsu Choudhary</text>
+  <text x="88" y="247" fill="#E5B5C7" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="2">UI/UX  ·  PRODUCT CRAFT  ·  ENGINEERING</text>
+  <text x="88" y="311" fill="#F8F0F3" fill-opacity="0.62" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="1">Thoughtful digital experiences, built with care.</text>
+
+  <path d="M88 350H566" stroke="#701A3D" stroke-width="2"/>
+  <path d="M88 350H566" stroke="#C77B9B" stroke-opacity="0.45" stroke-width="5" filter="url(#ah-glow)"/>
+  <path d="M88 350H566" stroke="url(#ah-streak)" stroke-width="2" stroke-dasharray="86 390">
+    <animate class="ah-motion" attributeName="stroke-dashoffset" values="476;0" dur="5s" repeatCount="indefinite"/>
+  </path>
+  <text x="88" y="398" fill="#C77B9B" font-family="Arial, Helvetica, sans-serif" font-size="11" letter-spacing="3">STRUCTURED CODE. CREATIVE EXECUTION.</text>
+</svg>

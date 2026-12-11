@@ -1,46 +1,53 @@
 <div align="center">
   <img src="./assets/annsu-hero.svg" width="100%" alt="Annsu Choudhary — structured code, creative execution">
   <br>
-  <a href="https://annsuchoudhary.netlify.app/">Portfolio</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/AnnsuChoudhary">GitHub</a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/annsu-choudhary-1b8775297">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="https://leetcode.com/u/annsuchoudhary/">LeetCode</a>
-  &nbsp;·&nbsp;
-  <a href="https://www.codechef.com/users/annsu">CodeChef</a>
-  &nbsp;·&nbsp;
-  <a href="https://codolio.com/profile/Annsu">Codolio</a>
+  <strong>
+    <a href="https://annsuchoudhary.netlify.app/">Portfolio</a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/AnnsuChoudhary">GitHub</a>
+    &nbsp;·&nbsp;
+    <a href="https://www.linkedin.com/in/annsu-choudhary-1b8775297">LinkedIn</a>
+    &nbsp;·&nbsp;
+    <a href="https://leetcode.com/u/annsuchoudhary/">LeetCode</a>
+    &nbsp;·&nbsp;
+    <a href="https://www.codechef.com/users/annsu">CodeChef</a>
+    &nbsp;·&nbsp;
+    <a href="https://codolio.com/profile/Annsu">Codolio</a>
+  </strong>
 </div>
 
 <br>
 
 <p align="center">
-  <strong>B.Tech in CSE (AI)</strong> · Galgotias College of Engineering and Technology · 2023–2027
+  <strong>B.Tech in CSE (AI)</strong><br>
+  Galgotias College of Engineering and Technology · 2023–2027
 </p>
 
-I build thoughtful digital experiences where **UI/UX and product craft lead**: clear flows, considered visual details, and purposeful interactions. I enjoy pairing that care for how a product feels with the engineering that makes it work.
+<p align="center">
+  I build thoughtful digital experiences where <strong>UI/UX and product craft lead</strong>:
+  clear flows, considered visual details, and purposeful interactions.
+  I pair care for how a product feels with the engineering that makes it work.
+</p>
 
 ---
 
-## Selected work
+## Featured projects
 
 ### [Hybrid Fake News & Misinformation Detection](https://github.com/AnnsuChoudhary/Fake-News-Misinformation-Detection-Platform)
 
-A misinformation analysis platform combining content and propagation analysis. The repository includes a FastAPI backend and a React/Vite frontend, with DistilBERT and graph-convolution models in its inference stack.
+Combines content and propagation analysis in a misinformation platform, with a FastAPI backend, React/Vite frontend, and DistilBERT and graph-convolution models in its inference stack.
 
 ### [StarLab Adventure](https://github.com/AnnsuChoudhary/StarLab-Adventure) · [Live demo](https://starlabadventure.netlify.app/)
 
-An interactive virtual lab for guided science experiments, with Firebase Authentication and Firestore.
+An interactive virtual lab for guided science experiments, built with Firebase Authentication and Firestore.
 
 ### [Tab Manager](https://github.com/AnnsuChoudhary/Tab-Manager-Extension)
 
-A local-first Chrome extension for grouping tabs by domain, searching open tabs, and saving or restoring selected sessions.
+A local-first Chrome extension to group tabs by domain, search open tabs, and save or restore selected sessions.
 
 ---
 
-## Recognition & learning
+## Highlights & learning
 
 - **SheBuilds Hackemon** — HoverRobotix Sponsor Track Winner, Team Terminal Three · [Certificate](./Images/Achievements/SheBuilds%20Top%203.png)
 - **World's Computer Hacker League (WCHL) 2025** — qualified for the Regional and National rounds · [Regional certificate](./Images/Achievements/WCHL%20Regional%20Qualified.png) · [National certificate](./Images/Achievements/WCHL%20NAtional%20Qualified.png)
@@ -50,7 +57,7 @@ A local-first Chrome extension for grouping tabs by domain, searching open tabs,
 
 ---
 
-## Toolkit
+## Tech stack
 
 - **AI & data:** Python · PyTorch · DistilBERT · Graph Convolutional Networks
 - **Web & interface:** JavaScript · React · Vite · HTML · CSS
@@ -61,11 +68,22 @@ A local-first Chrome extension for grouping tabs by domain, searching open tabs,
 
 ## GitHub activity
 
-<div align="center">
-  <img src="./assets/contribution-grid.svg" width="100%" alt="Decorative contribution-grid illustration; this is not live GitHub activity data">
-</div>
+<p align="center">
+  <a href="https://github.com/AnnsuChoudhary">
+    <img src="https://ghchart.rshah.org/701A3D/AnnsuChoudhary" width="100%" alt="Live GitHub contribution activity for Annsu Choudhary">
+  </a>
+</p>
 
-<p align="center"><sub>Decorative illustration only — not live contribution data. No activity counts or statistics are displayed.</sub></p>
+<p align="center">
+  <a href="https://github.com/AnnsuChoudhary">
+    <img height="180" src="https://github-readme-stats-fast.vercel.app/api?username=AnnsuChoudhary&amp;show_icons=true&amp;include_all_commits=true&amp;theme=transparent&amp;hide_border=true&amp;title_color=701A3D&amp;icon_color=C77B9B&amp;text_color=5E4B53" alt="GitHub stats: commits, stars, pull requests, issues, and contributed repositories">
+  </a>
+  <a href="https://github.com/AnnsuChoudhary">
+    <img height="180" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=AnnsuChoudhary&amp;layout=compact&amp;theme=transparent&amp;hide_border=true&amp;title_color=701A3D&amp;text_color=5E4B53" alt="Most-used programming languages across public GitHub repositories">
+  </a>
+</p>
+
+<p align="center"><sub>Live public GitHub data. Private contributions appear only when enabled in your GitHub profile settings.</sub></p>
 
 ---
 

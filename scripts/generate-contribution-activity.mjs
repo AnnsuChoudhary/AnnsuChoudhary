@@ -47,7 +47,7 @@ const days =
 const weeks = Math.ceil((firstDay + days) / 7);
 const width = left + weeks * step + 54;
 const height = top + 7 * step + 28;
-const colors = ["#21262d", "#39216e", "#5b35ad", "#8b5cf6", "#c4b5fd"];
+const colors = ["#ebd9c2", "#e6c29a", "#c88a55", "#8b5e3c", "#4a2c1a"];
 const monthNames = [
   "Jan",
   "Feb",
@@ -90,13 +90,13 @@ const total =
     : contributions.reduce((sum, contribution) => sum + contribution.count, 0);
 
 const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-labelledby="title description">
-  <rect x="0" y="0" width="${width}" height="${height}" rx="8" fill="#0d1117"/>
+  <rect x="0" y="0" width="${width}" height="${height}" rx="8" fill="#fff8ed"/>
   <title id="title">GitHub contribution activity for ${username}</title>
   <desc id="description">${total} contributions over the last year, shown as a daily calendar heatmap.</desc>
   <style>
-    text { font-family: sans-serif; fill: #e6edf3; font-size: 11px; }
-    .label { fill: #c9d1d9; }
-    .heading { fill: #ffffff; font-size: 14px; font-weight: 600; }
+    text { font-family: sans-serif; fill: #4a2c1a; font-size: 11px; }
+    .label { fill: #795a3a; }
+    .heading { fill: #3b2417; font-size: 14px; font-weight: 600; }
   </style>
   <text x="${left}" y="14" class="heading">${total} contributions in the last year</text>
   <text x="0" y="${top + step + 8}" class="label">Mon</text>

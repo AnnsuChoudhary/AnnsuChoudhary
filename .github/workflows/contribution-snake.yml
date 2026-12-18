@@ -16,6 +16,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Generate contribution activity graph
+        run: node scripts/generate-contribution-activity.mjs
       - uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}

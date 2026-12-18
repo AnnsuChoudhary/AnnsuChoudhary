@@ -183,7 +183,23 @@ A local-first Chrome extension for grouping tabs by domain, searching open tabs,
 
 ---
 
+## GitHub Trophies
+
+<div align="center">
+  <img src="https://github-trophies.vercel.app/?username=AnnsuChoudhary" width="100%" alt="GitHub achievement trophies">
+</div>
+
+---
+
 ## Contribution Activity
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/AnnsuChoudhary/AnnsuChoudhary/output/github-contribution-activity.svg" width="100%" alt="GitHub contribution activity heatmap for the last year">
+</div>
+
+---
+
+## Contribution Snake
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AnnsuChoudhary/AnnsuChoudhary/output/github-contribution-grid-snake-dark.svg">

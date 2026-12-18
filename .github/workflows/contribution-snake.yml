@@ -16,14 +16,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Generate contribution activity graph
-        run: node scripts/generate-contribution-activity.mjs
       - uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=#4a2c1a&color_dots=#ebd9c2,#e6c29a,#c88a55,#8b5e3c,#4a2c1a
-            dist/github-contribution-grid-snake-dark.svg?color_snake=#fff4e0&color_dots=#2a1c14,#5a3825,#8b5e3c,#c88a55,#ebd9c2
+            dist/github-contribution-grid-snake.svg?color_snake=#4a2c1a&color_dots=#ebedf0,#f3dfc5,#d7b08c,#b8794e,#6b3f24
+            dist/github-contribution-grid-snake-dark.svg?color_snake=#fff1d6&color_dots=#161b22,#5c3a21,#8b5e3c,#c68b59,#fff1d6
       - uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}

@@ -191,16 +191,6 @@ A local-first Chrome extension for grouping tabs by domain, searching open tabs,
 
 ---
 
-## Contribution Activity
-
-See the [live contribution calendar on GitHub](https://github.com/AnnsuChoudhary).
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/AnnsuChoudhary/AnnsuChoudhary/output/github-contribution-activity.svg" width="100%" alt="GitHub contribution activity heatmap for the last year">
-</div>
-
----
-
 ## Contribution Snake
 
 <picture>

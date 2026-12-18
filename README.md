@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:7C3AED&height=220&section=header&text=Annsu%20Choudhary&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20AI%20%2F%20ML%20Engineer%20%E2%80%A2%20Full-Stack%20Developer&descSize=18&descAlignY=58" width="100%" alt="Annsu Choudhary profile banner">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:7C3AED&height=220&section=header&text=Annsu%20Choudhary&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=B.Tech%20CSE%20%28AI%29%20Student%20%E2%80%A2%20Developer&descSize=18&descAlignY=58" width="100%" alt="Annsu Choudhary profile banner">
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=760&lines=Engineering+scalable+software;Building+practical+AI+systems;Designing+full-stack+products;Turning+ideas+into+maintainable+systems" alt="Typing introduction">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=760&lines=Learning+by+building;Web+apps+and+ML+pipelines;Browser+extensions;Contributing+to+open+source" alt="Typing introduction">
 </div>
 
 <div align="center">
@@ -23,14 +23,9 @@
 
 ## About
 
-I am a software engineer and B.Tech Computer Science student specializing in Artificial Intelligence. I design and build reliable full-stack applications, intelligent systems, and developer-first products with an emphasis on clean architecture, measurable performance, security, and maintainability.
+I am a B.Tech CSE (AI) student at Galgotias College of Engineering and Technology (2023–2027), learning through hands-on work. I build web apps, ML pipelines, and browser extensions, and contribute to open-source projects by fixing bugs/issues and adding features.
 
-- **Software Engineering:** Python, C++, JavaScript, object-oriented design, REST APIs, and modular system architecture.
-- **AI / ML:** Machine learning, natural language processing, model integration, and data-driven application development.
-- **Full Stack:** Responsive interfaces, FastAPI and Firebase backends, authentication, databases, and browser extensions.
-- **Product Mindset:** I translate real-world problems into focused features, validate assumptions, and deliver polished end-to-end experiences.
-
-**Open To:** Software engineering roles, AI/ML engineering positions, full-stack development, open-source collaboration, and technical partnerships.
+**Open To:** Learning opportunities, open-source collaboration, and student developer projects.
 
 ---
 
@@ -39,39 +34,30 @@ I am a software engineer and B.Tech Computer Science student specializing in Art
 ### Languages
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,c,js,java,html,css&theme=dark" alt="Programming languages">
+  <img src="https://skillicons.dev/icons?i=python,cpp,c,js,java,html,css,mysql&theme=dark" alt="Programming languages">
 </div>
+
+Python, C, C++, HTML, CSS, JavaScript, SQL (MySQL), Java (basic)
 
 ### Frontend
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,bootstrap&theme=dark" alt="Frontend technologies">
+  <img src="https://skillicons.dev/icons?i=react,js,html,css&theme=dark" alt="Frontend technologies">
 </div>
 
 ### Backend & Databases
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=fastapi,firebase,mysql,postgresql,mongodb,sqlite&theme=dark" alt="Backend and database technologies">
+  <img src="https://skillicons.dev/icons?i=fastapi,firebase,mysql&theme=dark" alt="Backend and database technologies">
 </div>
 
-### Cloud, DevOps & Tooling
+**ML / Data:** DistilBERT, GCN, XGBoost, CNN, scikit-learn
+
+### Tools & Platforms
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,docker,aws,vercel,netlify,vscode,linux,postman&theme=dark" alt="Cloud DevOps and tooling">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,copilot,netlify&theme=dark" alt="Tools and platforms">
 </div>
-
----
-
-## AI / ML Expertise
-
-| Domain | Proficiency | Details |
-|:--|:--:|:--|
-| Machine Learning | Advanced | Classification, feature engineering, model evaluation, scikit-learn, and end-to-end ML workflows |
-| Natural Language Processing | Advanced | Text classification, misinformation detection, DistilBERT, semantic analysis, and transformer inference |
-| Graph Machine Learning | Intermediate | Graph convolution networks and relationship-based propagation modeling |
-| Deep Learning | Intermediate | Neural network design, PyTorch workflows, training, and evaluation |
-| Generative AI | Intermediate | AWS Generative AI Foundations, responsible AI, prompt workflows, and model-grounded applications |
-| Data Engineering | Intermediate | Data preprocessing, structured storage, analysis pipelines, and API integration |
 
 ---
 
@@ -81,11 +67,9 @@ I am a software engineer and B.Tech Computer Science student specializing in Art
   <summary><b>TwinLife — Personal Health Platform</b></summary>
   <br>
 
-An open-source personal health workspace for organizing medical records, nutrition, fitness activity, health timelines, and emergency information. The platform supports local demo mode and Firebase-backed authentication and user-owned data.
+Open-source personal health workspace for organizing medical records, nutrition, fitness, and emergency info.
 
-| Stack | Scale | Performance | Security | Impact |
-|:--|:--|:--|:--|:--|
-| Python, FastAPI, HTML, CSS, JavaScript, Firebase | Modular web application with public health workspace flows | Responsive pages, protected application routes, and local/demo fallback | Firebase Authentication, Firestore, Storage, and access rules | Improves organization of personal health information |
+**Tech Stack:** Python, FastAPI, HTML, CSS, JavaScript, Firebase
 
 **[Repository](https://github.com/AnnsuChoudhary/TwinLife) · [Live Product](https://twinlife-frontend.vercel.app)**
 </details>
@@ -94,11 +78,9 @@ An open-source personal health workspace for organizing medical records, nutriti
   <summary><b>Hybrid Fake News & Misinformation Detection</b></summary>
   <br>
 
-A hybrid misinformation detection platform combining content-based language analysis with propagation-aware graph signals. It integrates DistilBERT and Graph Convolutional Network models behind a FastAPI service and a practical web interface.
+Hybrid misinformation detection system combining DistilBERT content analysis and Graph Convolutional Network (GCN) propagation signals. I worked on the ML pipeline as part of a team project.
 
-| Stack | Scale | Performance | Security | Impact |
-|:--|:--|:--|:--|:--|
-| Python, FastAPI, DistilBERT, Graph Convolutional Networks, React/Vite | Multi-model inference pipeline with web and API layers | Batched NLP inference and graph-aware classification | Input validation and separated model/API responsibilities | Supports automated triage of potentially unreliable content |
+**Tech Stack:** Python, DistilBERT, GCN
 
 **[Repository](https://github.com/AnnsuChoudhary/Fake-News-Misinformation-Detection-Platform)**
 </details>
@@ -107,24 +89,31 @@ A hybrid misinformation detection platform combining content-based language anal
   <summary><b>StarLab Adventure — Virtual Science Lab</b></summary>
   <br>
 
-A browser-based virtual laboratory that brings interactive physics, chemistry, biology, geography, and astronomy experiments to students. Firebase powers authentication, progress tracking, profiles, and achievements.
+Browser-based interactive virtual science lab for students with Firebase auth and progress tracking. Built as a web development project.
 
-| Stack | Scale | Performance | Security | Impact |
-|:--|:--|:--|:--|:--|
-| HTML, CSS, JavaScript, Firebase Auth, Firestore | Multi-subject virtual laboratory experience | Lightweight browser rendering and real-time user state | Firebase-backed identity and role-aware data access | Makes practical science exploration more accessible |
+**Tech Stack:** HTML, CSS, JavaScript, Firebase Auth, Firestore
 
 **[Repository](https://github.com/AnnsuChoudhary/StarLab-Adventure) · [Live Demo](https://starlabadventure.netlify.app/)**
+</details>
+
+<details>
+  <summary><b>Fasal Sathi — Crop Yield Prediction</b></summary>
+  <br>
+
+Crop yield prediction and optimization platform using ML models.
+
+**Tech Stack:** XGBoost, CNN, React, FastAPI
+
+**[Repository](https://github.com/AnnsuChoudhary/NSOCagri) · [Live Demo](https://fasal-saathi.vercel.app/)**
 </details>
 
 <details>
   <summary><b>Tab Manager — Browser Productivity Extension</b></summary>
   <br>
 
-A local-first Chrome extension for grouping tabs by domain, searching open tabs, and saving or restoring selected browsing sessions without a remote backend.
+Local-first Chrome extension to group tabs by domain, search open tabs, and save/restore browsing sessions.
 
-| Stack | Scale | Performance | Security | Impact |
-|:--|:--|:--|:--|:--|
-| JavaScript, Chrome Extension APIs, HTML, CSS | Browser-level session management | Local filtering and low-overhead tab operations | No remote data dependency and minimal extension permissions | Reduces tab overload and improves browsing workflows |
+**Tech Stack:** JavaScript, Chrome Extension APIs, HTML, CSS
 
 **[Repository](https://github.com/AnnsuChoudhary/Tab-Manager-Extension)**
 </details>
@@ -137,18 +126,26 @@ A local-first Chrome extension for grouping tabs by domain, searching open tabs,
 
 | Recognition | Details |
 |:--|:--|
-| HoverRobotix Sponsor Track Winner | SheBuilds Hackemon · Team Terminal Three |
+| HoverRobotix Sponsor Track Winner | SheBuilds Hackathon · Team Terminal Three |
 | Regional & National Qualifier | World's Computer Hacker League 2025 |
-| Elite Coders Summer of Code | Top 500 participant · 2026 |
-| Elite Coders Winter of Code | TwinLife contributor · 2027 |
-| National Service Open Contribution | Open-source contributor · 2026 |
-| Hackathon & Competition Participation | Adobe, Code for Bharat, Crave the Code, Flipkart Runway, Frontend Battle, Tech Jam, and Unstop |
+| Tech Jam 2.0 Finalist | Hackathon finalist |
+| Code for Bharat | Round 2 |
+| Hackathon & Competition Participation | Adobe, Crave the Code, Flipkart Runway, Frontend Battle, and Unstop |
 
 </div>
 
 ---
 
-## Open Source Contributions & Achievements
+## Open Source Contributions
+
+| Program | Contribution |
+|:--|:--|
+| Elite Coders Summer of Code (ECSoC) 2026 | Top 500 participant & contributor |
+| Elite Coders Winter of Code (ECWoC) 2026 | Open-source contributor (TwinLife) |
+| GirlScript Summer of Code (GSSoC) 2026 | Open-source contributor |
+| National Service Open Contribution 2026 | Open-source contributor |
+
+My contributions have focused on fixing bugs/issues and adding features.
 
 <div align="center">
   <a href="./Images/Open%20Source%20Program/ECSOC%20Top%20500%20certificate.jpeg"><img src="./Images/Open%20Source%20Program/ECSOC%20Top%20500%20certificate.jpeg" width="48%" alt="ECSOC Top 500 certificate"></a>
@@ -164,7 +161,7 @@ A local-first Chrome extension for grouping tabs by domain, searching open tabs,
 <div align="center">
   <a href="https://leetcode.com/u/annsuchoudhary/"><img src="https://img.shields.io/badge/LeetCode-annsuchoudhary-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" height="36" alt="LeetCode profile"></a>
   <a href="https://www.geeksforgeeks.org/profile/annsu"><img src="https://img.shields.io/badge/GeeksforGeeks-annsu-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" height="36" alt="GeeksforGeeks profile"></a>
-  <a href="https://www.hackerrank.com/annsuchoudhary"><img src="https://img.shields.io/badge/HackerRank-annsuchoudhary-00EA64?style=for-the-badge&logo=hackerrank&logoColor=111827" height="36" alt="HackerRank profile"></a>
+  <a href="https://codolio.com/profile/Annsu"><img src="https://img.shields.io/badge/Codolio-Annsu-7C3AED?style=for-the-badge&logo=code&logoColor=white" height="36" alt="Codolio profile"></a>
   <a href="https://www.codechef.com/users/annsu"><img src="https://img.shields.io/badge/CodeChef-annsu-7B4C35?style=for-the-badge&logo=codechef&logoColor=white" height="36" alt="CodeChef profile"></a>
 </div>
 
@@ -205,24 +202,21 @@ A local-first Chrome extension for grouping tabs by domain, searching open tabs,
 
 ```yaml
 Learning:
-  - Advanced AI and machine learning systems
-  - System design and scalable backend architecture
-  - Applied NLP and graph-based intelligence
+  - Machine learning fundamentals
+  - Backend development with FastAPI
+  - Applied NLP and model pipelines
 
 Building:
   - TwinLife
-  - Production-ready AI application workflows
-  - Full-stack developer products
+  - ML-focused team projects
+  - Web apps and browser extensions
 
 Exploring:
-  - Cloud-native infrastructure
   - Open-source engineering
-  - Responsible and explainable AI
+  - Practical AI applications
 
 Open To:
-  - Software engineering opportunities
-  - AI / ML engineering roles
-  - Full-stack development opportunities
+  - Student developer projects
   - Open-source collaboration
 ```
 
@@ -240,7 +234,7 @@ Open To:
 ---
 
 <div align="center">
-  <b>Engineering useful systems with clarity, care, and measurable impact.</b>
+  <b>Learning by building and contributing.</b>
   <br><br>
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:7C3AED&height=120&section=footer" width="100%" alt="Footer banner">
 </div>

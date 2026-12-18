@@ -8,7 +8,7 @@
 
 <div align="center">
   <a href="https://github.com/AnnsuChoudhary/Portfolio"><img src="https://img.shields.io/badge/B.Tech-CSE%20%28AI%29-7C3AED?style=for-the-badge&labelColor=111827&logo=google-scholar&logoColor=white" alt="B.Tech in Computer Science and Engineering AI"></a>
-  <a href="https://github.com/AnnsuChoudhary/Portfolio"><img src="https://img.shields.io/badge/Galgotias%20University-2023%E2%80%932027-4F46E5?style=for-the-badge&labelColor=111827&logo=mortarboard&logoColor=white" alt="Galgotias University 2023 to 2027"></a>
+  <a href="https://github.com/AnnsuChoudhary/Portfolio"><img src="https://img.shields.io/badge/Galgotias%20College%20of%20Engineering%20and%20Technology-2023%E2%80%932027-4F46E5?style=for-the-badge&labelColor=111827&logo=mortarboard&logoColor=white" alt="Galgotias College of Engineering and Technology 2023 to 2027"></a>
   <img src="https://img.shields.io/badge/Location-India-6366F1?style=for-the-badge&labelColor=111827&logo=googlemaps&logoColor=white" alt="Location India">
 </div>
 
@@ -17,12 +17,6 @@
   <a href="https://www.linkedin.com/in/annsu-choudhary-1b8775297"><img src="https://img.shields.io/badge/LinkedIn-Connect-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:annsuchoudhary2004@gmail.com"><img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
   <a href="https://github.com/AnnsuChoudhary"><img src="https://img.shields.io/badge/GitHub-Follow-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-</div>
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=AnnsuChoudhary&label=Profile%20Views&color=7C3AED&style=flat-square" alt="Profile views">
-  <img src="https://img.shields.io/github/followers/AnnsuChoudhary?label=Followers&style=flat-square&color=4F46E5&logo=github" alt="GitHub followers">
-  <img src="https://img.shields.io/github/stars/AnnsuChoudhary?affiliations=OWNER&label=Stars&style=flat-square&color=8B5CF6&logo=github" alt="GitHub stars">
 </div>
 
 ---
@@ -154,13 +148,13 @@ A local-first Chrome extension for grouping tabs by domain, searching open tabs,
 
 ---
 
-## Open Source Contributions
+## Open Source Contributions & Achievements
 
 <div align="center">
-  <a href="./Images/Open%20Source%20Program/ECSOC%20Top%20500%20certificate.jpeg"><img src="https://img.shields.io/badge/ECSOC-Top%20500%20Contributor-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Elite Coders Summer of Code Top 500 certificate"></a>
-  <a href="./Images/Open%20Source%20Program/ECWOC%202026.png"><img src="https://img.shields.io/badge/ECWoC-Open%20Source%20Contributor-4F46E5?style=for-the-badge&logo=github&logoColor=white" alt="Elite Coders Winter of Code 2026 contribution"></a>
-  <a href="./Images/Open%20Source%20Program/GGSOC%202026.jpeg"><img src="https://img.shields.io/badge/GGSoC-Open%20Source%20Contributor-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="GirlScript Summer of Code 2026 contribution"></a>
-  <a href="./Images/Open%20Source%20Program/NSOC%20.png"><img src="https://img.shields.io/badge/NSOC-Open%20Source%20Contributor-6366F1?style=for-the-badge&logo=github&logoColor=white" alt="National Service Open Contribution"></a>
+  <a href="./Images/Open%20Source%20Program/ECSOC%20Top%20500%20certificate.jpeg"><img src="./Images/Open%20Source%20Program/ECSOC%20Top%20500%20certificate.jpeg" width="48%" alt="ECSOC Top 500 certificate"></a>
+  <a href="./Images/Open%20Source%20Program/ECWOC%202026.png"><img src="./Images/Open%20Source%20Program/ECWOC%202026.png" width="48%" alt="ECWoC 2026 open-source certificate"></a>
+  <a href="./Images/Open%20Source%20Program/GGSOC%202026.jpeg"><img src="./Images/Open%20Source%20Program/GGSOC%202026.jpeg" width="48%" alt="GirlScript Summer of Code 2026 certificate"></a>
+  <a href="./Images/Open%20Source%20Program/NSOC%20.png"><img src="./Images/Open%20Source%20Program/NSOC%20.png" width="48%" alt="National Service Open Contribution certificate"></a>
 </div>
 
 ---
@@ -189,28 +183,12 @@ A local-first Chrome extension for grouping tabs by domain, searching open tabs,
 
 ---
 
-## GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=AnnsuChoudhary&theme=discord&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" width="100%" alt="GitHub trophies">
-</div>
-
----
-
 ## Contribution Activity
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AnnsuChoudhary&bg_color=0D1117&color=C4B5FD&line=8B5CF6&point=A78BFA&area=true&hide_border=true&custom_title=Annsu%20Choudhary%20Contribution%20Graph" width="100%" alt="GitHub contribution activity graph">
-</div>
-
----
-
-## Contribution Snake
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AnnsuChoudhary/AnnsuChoudhary/output/github-contribution-grid-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AnnsuChoudhary/AnnsuChoudhary/output/github-contribution-grid-snake.svg">
-  <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/AnnsuChoudhary/AnnsuChoudhary/output/github-contribution-grid-snake.svg">
+  <img alt="Animated GitHub contribution activity snake" src="https://raw.githubusercontent.com/AnnsuChoudhary/AnnsuChoudhary/output/github-contribution-grid-snake.svg">
 </picture>
 
 ---
